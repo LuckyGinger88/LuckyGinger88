@@ -1,16 +1,13 @@
-## Hi there 👋
+# Good morning, I'm LuckyGinger88 🍕
 
-<!--
-**LuckyGinger88/LuckyGinger88** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Less talk, more commits. Full-stack developer.
 
-Here are some ideas to get you started:
+**Curious about:** self-hosting and APIs
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages:** Speaks Ukrainian, Romanian & a bit of Italian
+
+**Quick intro:** Full-stack developer · Python & Flask.
+
+**These days:** Learning Elixir and Perl; Building a local-first app.
+
+That's all for now — have a great day.
